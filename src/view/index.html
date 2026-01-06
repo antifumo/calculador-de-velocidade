@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Velocidade</title>
+  <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Velocidade</h1>
+
+    <select id="distancia">
+      <option value="">Escolha a distância</option>
+      <option value="1">Metros</option>
+      <option value="2">Quilômetros</option>
+    </select>
+
+    <input type="number" placeholder="Distância" id="n1">
+
+    <select id="tempotipo">
+      <option value="">Escolha o tempo</option>
+      <option value="1">Minutos</option>
+      <option value="2">Horas</option>
+    </select>
+
+    <input type="number" placeholder="Tempo" id="n2">
+
+    <button type="button" id="button">Enviar</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="../public/js/calculo.js"></script>
+</body>
+</html>
